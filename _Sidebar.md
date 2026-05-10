@@ -4,5 +4,6 @@ MtSharpGrain
 ***
 
 - [code](https://github.com/OxillenGlow/MtSharpGrain/)
-
-- [download](example.com/)
+- [home](https://github.com/OxillenGlow/MtSharpGrain/wiki)
+- [version](https://github.com/OxillenGlow/MtSharpGrain/wiki/CurrentVersion)
+- [download(not working yet)](http://example.com/)
