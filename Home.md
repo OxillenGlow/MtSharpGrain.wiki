@@ -8,4 +8,4 @@ A sand box, non voxel game with slightly smooth interconnected blocks.
 ### jVisualScripting
  allowing for coding.
 
-# See [[how to play|Start]]
+# See [[how to play|1-Start]]
