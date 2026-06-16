@@ -1,11 +1,11 @@
 # Welcome to the MtSharpGrain wiki!
 
-# Basic idea
+## Basic idea
 A sand box, non voxel game with slightly smooth interconnected blocks.
 
 ## Special points
 
-### jVisualScripting
+## jVisualScripting
  allowing for coding.
 
-# See [[how to play|1-Start]]
+## See [[how to play|1-Start]]
