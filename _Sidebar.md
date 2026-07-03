@@ -6,6 +6,7 @@
 - [[How to play?|1/Start]]
     - [[Install|1.1/Install]]
     - [[Game play|1.2/Play]]
+- [[How to code modifiers on JavaScript?|2.1/Code]]
 - [[How to code in jVisualScripting?|2/jVisualScripting]]
 - [Source Code](https://github.com/OxillenGlow/MtSharpGrain/)
 - [Versions](https://github.com/OxillenGlow/MtSharpGrain/wiki/CurrentVersion)
