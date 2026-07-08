@@ -9,6 +9,9 @@ Currently, coding can only be done by clowning this repo and editing the .jvs fi
 > [!WARNING]
 JVisualScripting will **not** be fully working for some time and is not a top priority for me!
 
+> [!TIP]
+However JavaScript still works, just go to the JavaScript page to learn how to make some plugins/modification to the game.
+
 ![Picture](https://raw.githubusercontent.com/openconcerto/jVisualScripting/main/editor.png)
 
 # jVisualScripting
