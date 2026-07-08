@@ -1,5 +1,14 @@
 Go check out [home of jVisualScripting](https://github.com/openconcerto/jVisualScripting)
 
+> [!WARNING]
+This is still under construction 🚧. print("!place x y z type") and print("!break x y z") is the only connection to game.
+
+> [!WARNING]
+Currently, coding can only be done by clowning this repo and editing the .jvs file in a place even I forgot.
+
+> [!WARNING]
+JVisualScripting will **not** be fully working for some time and is not a top priority for me!
+
 ![Picture](https://raw.githubusercontent.com/openconcerto/jVisualScripting/main/editor.png)
 
 # jVisualScripting
