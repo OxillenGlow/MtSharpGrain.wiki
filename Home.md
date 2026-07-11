@@ -17,4 +17,4 @@ for
 
 allowing for block based scripting (not suggested for anything other than making the world dynamic in some places).
 
-## See [[how to play|1-Start]]
+## See [[download and play|1-Start]]
