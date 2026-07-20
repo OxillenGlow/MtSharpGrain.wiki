@@ -13,6 +13,11 @@ for
 - adding gui elements
 - controling the players
 
+**ANYONE** can make their own mod as modding is super easy if you have a basic understanding of JavaScript or just vibe coding with AI. 
+
+### You
+can make a mini game mod of whatever fun idea you had!
+
 #### jVisualScripting
 
 allowing for block based scripting (not suggested for anything other than making the world dynamic in some places).
