@@ -3,7 +3,6 @@
 ***
 
 ### [Home](https://github.com/OxillenGlow/MtSharpGrain/wiki)
-### [[How to play?|1/Start]]
 ### [[Install|1.1/Install]]
 ### [[Game play|1.2/Play]]
 ### [[How to code modifiers using JavaScript?|2.1/Code]]
