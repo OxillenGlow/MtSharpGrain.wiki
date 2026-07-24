@@ -8,7 +8,7 @@
 - [[How to play with mods?|How to play with mods]]
 ### [[How to make my own Mod?|2.1/Code]]
 (don't worry **ANYONE** can make their own mod as modding is super easy especially with AI. **You** can make a mini game mod of whatever fun idea you had!)
-- [[How to code wirh default mods|Default js mods]]
+- [[How to code with default mods|Default js mods]]
 ###### [[jVisualScripting|2/jVisualScripting]] (still in construction 🚧)
 ### [Source Code](https://github.com/OxillenGlow/MtSharpGrain/)
 - [Versions](https://github.com/OxillenGlow/MtSharpGrain/wiki/CurrentVersion)
