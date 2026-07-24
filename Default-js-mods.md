@@ -1,3 +1,29 @@
 in construction 🚧
 
 Go [here](https://github.com/OxillenGlow/MtSharpGrain/tree/main/src/main/resources/mods) for actual code
+
+## Message convention anf use
+
+### Kill player
+To kill a player send a JSON.stringify(JSONobject) that has fields
+
+```js
+{
+    messageType: "die",
+    reason: "you staved" // or anything else here
+}
+```
+
+
+### Placement
+When a block is placed and placement is registered and intercepted by Open_Inventory/SurvivalFramework mod pack, a message of content:
+
+```js
+{
+    messageType: "blockNotifyFromFramework",
+    x: x, y: y, z: z,
+    pre: pre, //the block before
+    post: post //the block after
+}
+```
+strinified will be sent out
