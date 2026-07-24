@@ -13,4 +13,4 @@ You can click on a mod's name like `Open_Inventory` to view the mod's settings o
 
 You can also click on the name in the home screen if you have saved the mod.
 
-A system of easily downloading the mods is upcoming. For now, you can go to [[list of mods|Mod list]] to find mods.
+A system of easily downloading the mods is upcoming. For now, you can go to [[list of mods|Mod/Plugin list]] to find mods.
