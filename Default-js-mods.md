@@ -27,3 +27,24 @@ When a block is placed and placement is registered and intercepted by Open_Inven
 }
 ```
 strinified will be sent out
+
+### Send messages with 
+```
+Mod.send(JSON.stringify({
+    messageType: "someType",
+    //... rest of message
+}));
+```
+
+### Recive messages with
+```
+function onReceive(data, fromPack) {
+    var msg;
+    try {
+        msg = JSON.parse(data);
+    } catch (e) {
+        return; // not JSON — not meant for us
+    }
+    // ... rest of your on recive stuff
+}
+```
