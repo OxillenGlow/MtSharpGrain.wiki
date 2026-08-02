@@ -27,7 +27,8 @@ When a block is placed and placement is registered and intercepted by Open_Inven
 }
 ```
 strinified will be sent out
-
+> [!WARNING]
+> Inventory has been moved to java side so best to use the Engine api to register listeners for block place.
 ### Send messages with 
 ```
 Mod.send(JSON.stringify({
