@@ -1,6 +1,7 @@
 # Info stack
 
 Java version: 21+ for correct multithreading 
+
 Built using GitHub actions directly from source code. See [[yml|https://github.com/OxillenGlow/MtSharpGrain/blob/main/.github/workflows/release.yml]]
 
 
