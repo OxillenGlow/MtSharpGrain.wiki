@@ -9,6 +9,10 @@ Built using GitHub actions directly from source code. See [[yml|https://github.c
 
 This is the current state and progress of this project (best current state is still in [readme](https://github.com/OxillenGlow/MtSharpGrain/blob/main/README.md#what-am-i-working-on-now)
 
+### August 27, 2026
+
+Im very happy right now as the set interval thing worked. It didn't even seem laggy which was the best part.
+
 ### August 2, 2026
 
 Replit made a big refactoring a few days ago and there are buggs all over it.
