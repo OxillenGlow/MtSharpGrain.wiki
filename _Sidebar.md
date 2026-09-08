@@ -6,6 +6,7 @@
 ### [[Install|1.1/Install]]
 ### [[Game play|1.2/Play]]
 - [[How to play with mods?|How to play with mods]]
+- [[What buildings are there?|Buildings]]
 ### [[How to make my own Mod?|2.1/Code]]
 (don't worry **ANYONE** can make their own mod as modding is super easy especially with AI. **You** can make a mini game mod of whatever fun idea you had!)
 - [[How to code with default mods|Default js mods]]
