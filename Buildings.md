@@ -1,6 +1,6 @@
 # List
 
-### Green house
+### The Greenhouse
 
 We are not sure what is it but we will call it a greenhouse.
 
@@ -9,5 +9,5 @@ They look like glass balls with green stuff inside (some say its glass), most of
 
 
 - **Size** ??? Different sizes
-- **Picture** 
+- **Picture:** 
 <img src="https://github.com/user-attachments/assets/8d92122f-f724-4aa3-9799-017038ecc385" />
