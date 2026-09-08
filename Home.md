@@ -14,7 +14,7 @@ for
 - adding gui elements
 - controling the players
 
-**ANYONE** can make their own mod as modding is super easy if you have a basic understanding of JavaScript or just vibe coding with AI. 
+**ANYONE** can make their own mod as modding is super easy if you have a basic understanding of JavaScript <sup>or just vibe coding with AI (Ofc, you dont have to if you dont want to)<sup/>.
 
 **You**
 can make a mini game mod of whatever fun idea you had!
