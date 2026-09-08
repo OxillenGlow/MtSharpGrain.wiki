@@ -1,10 +1,11 @@
 # Welcome to the MtSharpGrain wiki!
 
-#### Basic idea
-A sand box, non voxel game with slightly smooth interconnected blocks.
 
-#### Special points
-This game has:
+MtSharpGrain is a sandbox, non voxel game with slightly smooth interconnected blocks.
+
+Focused on js mods currently...
+
+Special points:
 
 ##### [[JavaScript|2.1 Code]] plugin/modifier api
 
@@ -26,8 +27,10 @@ allowing for block based scripting (not suggested for anything other than making
 > [!WARNING]
 > jVisualScripting is not ready for use yet!
 
-To start, go to the [[install|1.1/Install]] page.
+# To start, go to the [[install|1.1/Install]] page.
 
-Play! Go to the [[play page|1.2/Play]] for more.
+# Play! Go to the [[play page|1.2/Play]] for more.
+
+Also check out the [[buildings|Buildings]]
 
 If you want to modify it and add plugins: [[code|2.1-Code]]
