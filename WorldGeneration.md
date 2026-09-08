@@ -4,6 +4,8 @@ Code at: https://github.com/OxillenGlow/MtSharpGrain/blob/main/src/main/resource
 
 *Mtsharpgrain* uses a **deterministic, procedural world generation system** to create its terrain. Every chunk is generated using a combination of mathematical functions and pseudo-randomness, ensuring consistency across the world and between game sessions.
 
+See [[buildings|Buildings]] for more on prebuilt buildings.
+
 ---
 
 ## **Overview**
@@ -94,7 +96,15 @@ The world is divided into **16x16x16 chunks**, and each chunk is generated indep
 
 ---
 
-### 8. **Spherical "Ball" Structures**
+### 8. **Static JavaScript chunks**
+
+Like storage air but statically stored in JavaScript [chunkgen.js](https://github.com/OxillenGlow/MtSharpGrain/blob/main/src/main/resources/chunkgen.js#L18) file.
+
+You can easily make new ones with the (online editor)[https://oxillenglow.github.io/mtsharpgrain/chunkbuilder/]!
+
+Just open the editor and create your custom chunk, then copypast it inside an array in the js (remember to add the "," to seperate it from [[other pre made chunks|Buildings]])
+
+### 9. **Spherical "Ball" Structures**
 
 - **5% of chunks** that contain both air and ground will generate a **spherical structure**.
 - **Radius**: 5–10 blocks.
