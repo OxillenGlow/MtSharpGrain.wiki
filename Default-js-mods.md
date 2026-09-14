@@ -2,7 +2,7 @@ in construction 🚧
 
 Go [here](https://github.com/OxillenGlow/MtSharpGrain/tree/main/src/main/resources/mods) for actual code
 
-## Message convention anf use
+## Message convention and use
 
 ### Kill player
 To kill a player send a JSON.stringify(JSONobject) that has fields
