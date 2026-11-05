@@ -8,7 +8,7 @@
 - [[How to play with mods?|How to play with mods]]
 - [[What buildings are there?|Buildings]]
 ### [[How to make my own Mod?|2.1/Code]]
-(don't worry **ANYONE** can make their own mod as modding is super easy especially with AI. **You** can make a mini game mod of whatever fun idea you had!)
+(don't worry it's probably not that hard and from my experience, AIs can help a lot)
 - [[How to code with default mods|Default js mods]]
 - [[How to play with mods|How to play with mods]]
 - [[How is the world generated?|WorldGeneration]]
