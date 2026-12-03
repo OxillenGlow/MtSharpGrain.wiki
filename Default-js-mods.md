@@ -49,3 +49,5 @@ function onReceive(data, fromPack) {
     // ... rest of your on recive stuff
 }
 ```
+
+There is already a system for making simple NPCs see [this](https://github.com/OxillenGlow/MtSharpGrain/blob/main/src/main/resources/mods/npcs/SIMPLE-USAGE.md).
