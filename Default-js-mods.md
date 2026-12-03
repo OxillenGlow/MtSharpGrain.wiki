@@ -14,6 +14,18 @@ To kill a player send a JSON.stringify(JSONobject) that has fields
 }
 ```
 
+```
+{
+    messageType: "ranged attack",
+    x: 10012.5,
+    y: 18.0,
+    z: -4.2,
+    damage: 40,                    // % player heart points if player is inside radius
+    radius: 6,
+    reason: "grenade"
+}
+```
+
 
 ### Placement
 When a block is placed and placement is registered and intercepted by Open_Inventory/SurvivalFramework mod pack, a message of content:
